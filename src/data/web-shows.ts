@@ -88,12 +88,20 @@ import TheEternaut from "@/web-show/the-eternaut.jpg";
 
 import Reply1988 from "@/web-show/reply-1988.webp";
 
+import StudyGroup2025 from "@/web-show/study-group-2025.webp";
+
 export type WebShow = {
   name: string;
   img: StaticImageData;
 };
 
 export const WEB_SHOWS: { [key: string]: WebShow[] } = {
+  "Nov '26": [
+    {
+      name: "Study Group (TV Series 2025)",
+      img: StudyGroup2025,
+    },
+  ],
   "Oct '26": [
     {
       name: "Reply 1988 (TV Series 2015–2016)",

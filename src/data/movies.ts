@@ -280,12 +280,20 @@ import UnaBomber2026 from "@/movie/unabomber-2026.jpeg";
 import GhostInTheCell2026 from "@/movie/ghost-in-the-cell-2026.jpeg";
 import ApocalypseZNewWorld2026 from "@/movie/apocalypse-z-new-world-2026.jpeg";
 
+import TheOdyssey2026 from "@/movie/the-odyssey-2026.jpg";
+
 export type Movie = {
   name: string;
   img: StaticImageData;
 };
 
 export const MOVIES: { [key: string]: Movie[] } = {
+  "Nov '26": [
+    {
+      name: "The Odyssey (2026 film)",
+      img: TheOdyssey2026,
+    },
+  ],
   "Oct '26": [
     {
       name: "Apocalypse Z: New World (2026)",
