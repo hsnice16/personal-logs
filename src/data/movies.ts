@@ -284,6 +284,7 @@ import TheOdyssey2026 from "@/movie/the-odyssey-2026.jpg";
 
 import Hope2026Film from "@/movie/hope-2026-film.jpg";
 import Tesla2020Film from "@/movie/tesla-2020-film.jpg";
+import BethlehemKudumbaUnit2026 from "@/movie/bethlehem-kudumba-unit-2026.jpg";
 
 export type Movie = {
   name: string;
@@ -292,6 +293,10 @@ export type Movie = {
 
 export const MOVIES: { [key: string]: Movie[] } = {
   "Dec '26": [
+    {
+      name: "Bethlehem Kudumba Unit (2026)",
+      img: BethlehemKudumbaUnit2026,
+    },
     {
       name: "Tesla (2020 film)",
       img: Tesla2020Film,

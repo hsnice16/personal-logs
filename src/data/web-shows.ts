@@ -90,12 +90,20 @@ import Reply1988 from "@/web-show/reply-1988.webp";
 
 import StudyGroup2025 from "@/web-show/study-group-2025.webp";
 
+import CampusDrivers2026 from "@/web-show/campus-drivers-2026.jpg";
+
 export type WebShow = {
   name: string;
   img: StaticImageData;
 };
 
 export const WEB_SHOWS: { [key: string]: WebShow[] } = {
+  "Dec '26": [
+    {
+      name: "Campus Drivers (TV Series 2026)",
+      img: CampusDrivers2026,
+    },
+  ],
   "Nov '26": [
     {
       name: "Study Group (TV Series 2025)",
