@@ -287,12 +287,20 @@ import Tesla2020Film from "@/movie/tesla-2020-film.jpg";
 import BethlehemKudumbaUnit2026 from "@/movie/bethlehem-kudumba-unit-2026.jpg";
 import YadangTheSnitch2025 from "@/movie/yadang-the-snitch-2025.jpg";
 
+import TheGodfather1972 from "@/movie/the-godfather-1972.jpg";
+
 export type Movie = {
   name: string;
   img: StaticImageData;
 };
 
 export const MOVIES: { [key: string]: Movie[] } = {
+  "Jan '27": [
+    {
+      name: "The Godfather (1972)",
+      img: TheGodfather1972,
+    },
+  ],
   "Dec '26": [
     {
       name: "Yadang: The Snitch (2025)",
